@@ -72,6 +72,7 @@ export default function DashboardPage() {
         }).format(new Date())}
       </strong>
     </div>
+    </header>
 
     <div className="dashboard-summary-grid">
       <article className="summary-card">
